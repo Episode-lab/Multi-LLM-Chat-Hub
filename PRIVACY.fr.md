@@ -10,4 +10,4 @@
 - Rien n'est lu sur les sites que vous n'avez pas cochés. L'accès aux sites est demandé uniquement pour les chats cochés.
 - Pour supprimer toutes les données : supprimez l'extension dans `chrome://extensions`.
 
-> **À propos de la traduction.** Cette page a été traduite par un modèle d'IA et peut contenir des erreurs. Si vous remarquez une erreur, écrivez à epiai.lab@gmail.com ou [ouvrez un ticket sur GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) en indiquant l'endroit concerné.
+> **À propos de la traduction.** Cette page a été traduite par un modèle d'IA et peut contenir des erreurs. Si vous remarquez une erreur, écrivez à epiai.lab [at] gmail.com ou [ouvrez un ticket sur GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) en indiquant l'endroit concerné.

@@ -10,4 +10,4 @@
 - Von Websites, die Sie nicht ausgewählt haben, wird nichts gelesen. Der Zugriff auf Websites wird nur für die ausgewählten Chats angefragt.
 - So entfernen Sie alle Daten: Entfernen Sie die Erweiterung unter `chrome://extensions`.
 
-> **Zur Übersetzung.** Diese Seite wurde von einem KI-Modell übersetzt und kann Fehler enthalten. Wenn Sie einen Fehler finden, schreiben Sie an epiai.lab@gmail.com oder [eröffnen Sie ein Issue auf GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) und geben Sie die Stelle an.
+> **Zur Übersetzung.** Diese Seite wurde von einem KI-Modell übersetzt und kann Fehler enthalten. Wenn Sie einen Fehler finden, schreiben Sie an epiai.lab [at] gmail.com oder [eröffnen Sie ein Issue auf GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) und geben Sie die Stelle an.

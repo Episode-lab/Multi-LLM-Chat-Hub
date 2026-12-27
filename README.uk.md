@@ -161,4 +161,4 @@ Chrome не оновлює розширення, яке ви встановил�
 ## Ліцензія
 MIT. © 2026 Episode Lab. Сайт: https://episode-lab.github.io
 
-> **Про переклад.** Цю сторінку переклала модель. У тексті можливі помилки. Якщо ви помітили помилку, напишіть на epiai.lab@gmail.com або [відкрийте звернення на GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) і вкажіть, де вона.
+> **Про переклад.** Цю сторінку переклала модель. У тексті можливі помилки. Якщо ви помітили помилку, напишіть на epiai.lab [at] gmail.com або [відкрийте звернення на GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) і вкажіть, де вона.

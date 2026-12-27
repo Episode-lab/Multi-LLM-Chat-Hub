@@ -161,4 +161,4 @@ Chrome no actualiza una extensión que usted instaló a mano. Por eso el panel l
 ## Licencia
 MIT. © 2026 Episode Lab. Sitio: https://episode-lab.github.io
 
-> **Sobre la traducción.** Esta página fue traducida por un modelo de IA y puede contener errores. Si encuentra un error, escriba a epiai.lab@gmail.com o [abra una incidencia en GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) e indique dónde está.
+> **Sobre la traducción.** Esta página fue traducida por un modelo de IA y puede contener errores. Si encuentra un error, escriba a epiai.lab [at] gmail.com o [abra una incidencia en GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) e indique dónde está.

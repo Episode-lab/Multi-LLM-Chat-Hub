@@ -10,4 +10,4 @@
 - No se lee nada de los sitios que usted no marcó. El acceso a los sitios se solicita solo para los chats marcados.
 - Para eliminar todos los datos: elimine la extensión en `chrome://extensions`.
 
-> **Sobre la traducción.** Esta página fue traducida por un modelo de IA y puede contener errores. Si encuentra un error, escriba a epiai.lab@gmail.com o [abra una incidencia en GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) e indique dónde está.
+> **Sobre la traducción.** Esta página fue traducida por un modelo de IA y puede contener errores. Si encuentra un error, escriba a epiai.lab [at] gmail.com o [abra una incidencia en GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) e indique dónde está.

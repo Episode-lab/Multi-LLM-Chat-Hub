@@ -6,4 +6,4 @@ Multi-LLM Chat Hub (Episode Hub) bir deneydir. Bilgi amacıyla ve kişisel, tica
 
 Bazı sohbet hizmetleri (ChatGPT, Claude, Gemini, Qwen ve diğerleri) koşullarında mesajların otomatik gönderilmesini yasaklar. Bu uzantıyı kullanmak bu koşulları ihlal edebilir ve hesabınız kısıtlanabilir veya kapatılabilir. Her hizmeti kullanmadan önce koşullarını okuyun. Proje bu hizmetlerin hiçbiriyle bağlantılı değildir. Tüm ürün adları sahiplerine aittir.
 
-> **Çeviri hakkında.** Bu sayfa bir yapay zekâ modeli tarafından çevrilmiştir ve hata içerebilir. Bir hata fark ederseniz epiai.lab@gmail.com adresine yazın veya [GitHub'da bir kayıt açın](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) ve hatanın yerini belirtin.
+> **Çeviri hakkında.** Bu sayfa bir yapay zekâ modeli tarafından çevrilmiştir ve hata içerebilir. Bir hata fark ederseniz epiai.lab [at] gmail.com adresine yazın veya [GitHub'da bir kayıt açın](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) ve hatanın yerini belirtin.

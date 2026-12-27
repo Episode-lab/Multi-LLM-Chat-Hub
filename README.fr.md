@@ -161,4 +161,4 @@ Chrome ne met pas à jour une extension que vous avez installée à la main. C'e
 ## Licence
 MIT. © 2026 Episode Lab. Site : https://episode-lab.github.io
 
-> **À propos de la traduction.** Cette page a été traduite par un modèle d'IA et peut contenir des erreurs. Si vous remarquez une erreur, écrivez à epiai.lab@gmail.com ou [ouvrez un ticket sur GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) en indiquant l'endroit concerné.
+> **À propos de la traduction.** Cette page a été traduite par un modèle d'IA et peut contenir des erreurs. Si vous remarquez une erreur, écrivez à epiai.lab [at] gmail.com ou [ouvrez un ticket sur GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) en indiquant l'endroit concerné.

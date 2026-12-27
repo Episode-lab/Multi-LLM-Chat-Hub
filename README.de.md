@@ -161,4 +161,4 @@ Chrome aktualisiert keine Erweiterung, die Sie von Hand installiert haben. Desha
 ## Lizenz
 MIT. © 2026 Episode Lab. Website: https://episode-lab.github.io
 
-> **Zur Übersetzung.** Diese Seite wurde von einem KI-Modell übersetzt und kann Fehler enthalten. Wenn Sie einen Fehler finden, schreiben Sie an epiai.lab@gmail.com oder [eröffnen Sie ein Issue auf GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) und geben Sie die Stelle an.
+> **Zur Übersetzung.** Diese Seite wurde von einem KI-Modell übersetzt und kann Fehler enthalten. Wenn Sie einen Fehler finden, schreiben Sie an epiai.lab [at] gmail.com oder [eröffnen Sie ein Issue auf GitHub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/issues) und geben Sie die Stelle an.
